@@ -20,6 +20,6 @@ Experience a new level of organization with our digital version. Linked directly
 
 - **Seamless Integration:** Effortlessly sync your digital planner with the school's systems, ensuring accuracy and consistency in your academic schedule.
 
-**Navigate HZ** is not just a guide; it's your roadmap to a successful first year. Let the journey begin!
+**HZ planner** is not just a guide; it's your roadmap to a successful first year. Let the journey begin!
 
 *Empower yourself with knowledge, conquer challenges, and make your mark at HZ University of Applied Sciences.*
