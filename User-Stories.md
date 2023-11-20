@@ -141,3 +141,66 @@ As a student interested in extracurricular activities, I want the website to pro
 As a socially active student, I want the website to integrate social features such as forums or discussion boards, so I can connect with peers and exchange study resources and ideas.
 
 As a student with a hectic schedule, I want the website's planner to allow for color-coding and tagging of tasks, so I can categorize and prioritize my activities effectively.
+
+As a performance-driven student, I want the website to display my academic results and progress, so I can track my performance over time and identify areas for improvement.
+
+As a curious student, I want the website to provide comprehensive course information, including syllabi and recommended reading materials, so I can prepare adequately for my classes.
+
+As a goal-oriented student, I want the planner on the website to send task notifications and reminders, so I can stay on top of my assignments and deadlines.
+
+As a proactive learner, I want the website's timetable to automatically sync with the school's API, so I can stay updated with any changes to the schedule in real-time.
+
+As a visually impaired student, I want the website version to be compatible with screen readers and other assistive technologies, so I can access the information without any barriers.
+
+As a student on the go, I want the website version accessible via a QR code, so I can conveniently access the planner and related information on my mobile device.
+
+As a concerned parent, I want the teacher information section to include details such as contact information and office hours, so I can quickly communicate with the teachers when necessary.
+
+As a tech-savvy student, I want the student hotspot area to be clearly marked and updated regularly, so I can easily find the best spots for group discussions and collaborative work.
+
+As a busy student, I want the timetable to be customizable and easily accessible, so I can efficiently plan my daily schedule and manage extracurricular activities.
+
+As a new student, I want the study tips to be presented in an engaging and accessible manner, so I can effectively manage my study habits and workload.
+
+As a first-year student, I want the planner to be synchronized with the school year timetable, so I can easily keep track of important dates and deadlines.
+
+As a teacher, I want a user-friendly interface on the digital platform to easily upload and manage course materials, ensuring students have access to the necessary resources.
+
+As a student, I want to receive timely notifications or alerts for important academic deadlines, such as exam dates or assignment due dates, to stay organized and prepared.
+
+As a student, I expect the book material to be accurate and reliable.
+
+As a teacher, I hope first-year students quickly become familiar with the university's system (HZ).
+
+As a student, I wish for a way to transfer data from the physical book to the digital version.
+
+As a student, I hope the book is available for free due to financial constraints.
+
+As a student, I want the capability to create a personal planner on the digital platform.
+
+As a student, I want clear instructions on transitioning from the physical version to the digital version.
+
+As a student, I want the digital platform to reflect any schedule or course changes as soon as they are necessary.
+
+As a student, I want to use the digital platform to improve my planning skills.
+
+As a teacher, I want to be easily accessible to students seeking information about my course.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
