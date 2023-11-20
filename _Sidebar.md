@@ -1,6 +1,6 @@
 * [Home](Home)
 
-* [User stories](User-stories)
-  * [Student](Student)
-  * [Teacher](Teacher)
-  * [Developer](Developer)
+* [All user stories](User-stories)
+  * [Student user stories](Student)
+  * [Teacher user stories](Teacher)
+  * [Developer user stories](Developer)
