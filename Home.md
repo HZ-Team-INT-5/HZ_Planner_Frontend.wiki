@@ -8,7 +8,7 @@ Embark on your academic journey with confidence! **HZ Planner** is more than jus
 
 2. **City Hotspots:** Discover the pulse of the city surrounding your university. From cozy cafes to must-visit landmarks, we've curated a list of hotspots to make your university life memorable beyond the classroom.
 
-3. **Wisdom from Alumni:** Benefit from the experiences of those who have walked the same halls. Gain invaluable insights and practical advice from previous students who've conquered the challenges of the first year.
+3. **Wisdom from previous students:** Benefit from the experiences of those who have walked the same halls. Gain invaluable insights and practical advice from previous students who've conquered the challenges of the first year.
 
 4. **Course & Teacher Information:** Navigate your academic terrain with ease. Get a comprehensive overview of your courses and insights into the teaching staff, ensuring you're well-prepared for every class.
 
