@@ -1,10 +1,4 @@
-As a student assistant, I want to contribute to the creation of course materials (book or website) to earn ECs and ensure the study course is up-to-date.
-
 As a student, I want to create and adjust my schedule based on course and exam dates to help me plan my studies effectively.
-
-As a teacher, I want the ability to update the digital platform in case exam schedules need to be changed.
-
-As a student assistant, I want to contribute to the creation of course materials (book or website) to earn ECs and ensure the study course is up-to-date.
 
 As a student, I want access to course information, including course numbers and exam dates.
 
@@ -40,8 +34,6 @@ As a first year student, I want to be able to see the events that takes place in
 
 As a student, I want to discover the hotspots on campus where I can access high-speed Wi-Fi, so I can study or connect with friends conveniently.
 
-As a teacher, I want to be able to interact with the student through this platform
-
 As a student, I want to read advice from previous students who have successfully completed the ICT program, so I can learn from their experiences.
 
 As a student, I want to receive push notifications about important deadlines, events, and campus updates through the digital version of the guide.
@@ -58,13 +50,9 @@ As a student, I want to be able to save important sections or tips as favorites 
 
 As a student, I want to provide feedback or suggestions for improving the guide through a feedback form or feature.
 
-AS a developer, I need to ensure that the digital version of the guide is accessible on various platforms, including iOS, Android, and web browsers.
-
 As a first-year student, I want to be able to see milestones in my first year that I reach from passing something.
 
 As a first year student, I want to be able to lookup past experiences of students or useful guiding for my first year.
-
-AS A DEVeloper, I need to implement a content management system to allow easy updates and maintenance of the digital guide content, such as exam dates and lecturer information.
 
 As a first year student, I want to be able to lookup past experiences of students or useful guiding for my first year.
 
@@ -86,13 +74,9 @@ As a student looking for practical experience, I want guidance on how to secure 
 
 As an international student planning to study abroad, I want information on ICT programs and opportunities in different countries.
 
-As a teacher, I want to be able to inform a student of changes or suggestions for in their book.
-
 As a student, I want to have the most accurate data from learn so I can stay in sync with the changes in a course.
 
 As an international student planning to study abroad, I want information on ICT programs and opportunities in different countries.
-
-As a student assistant, I want to be able to add guides, so I can help out students with text and/or images to help new students with common issues and earn extra credits
 
 As a student, I want to be able to find basic guides such as a guide of how to navigate the HZ website and get important information, so I can learn easily what I need to do
 
@@ -107,10 +91,6 @@ As a student, I want to be able to edit or move items in my personal schedule, s
 As a student, I want to be able to add items to my personal schedule, so I can customize my schedule
 
 As a student, I want to be able to write personal notes on the online version
-
-As a teacher, I want the online planner to use Learn’s API, so that the students get accurate information for meetings and/or deadlines.
-
-As a teacher, I want to be able to modify the book for different studies, so that different courses can also use it.
 
 As a student, i want to have an overview of all the exams and the amount of ec’s that they earn, so that I can better understand how my year is going.
 
@@ -129,10 +109,6 @@ As a first-year student, I want the planner to be full of tips from older studen
 As a student, I want to have a space where I can write down notes, like deliverables and tips for exams.
 
 As a first-year student, i want to have a floorplan, so that I know where the rooms are placed.
-
-As a student assistant, i want to be able to contribute to the making of the planner, so that i can earn extra EC’s.
-
-As a teacher, I want the content to be updated yearly, so that the exam dates match.
 
 As a student, i want to have all the important information in one place, so that i don’t have to carry multiple planners.
 
@@ -154,8 +130,6 @@ As a visually impaired student, I want the website version to be compatible with
 
 As a student on the go, I want the website version accessible via a QR code, so I can conveniently access the planner and related information on my mobile device.
 
-As a concerned parent, I want the teacher information section to include details such as contact information and office hours, so I can quickly communicate with the teachers when necessary.
-
 As a tech-savvy student, I want the student hotspot area to be clearly marked and updated regularly, so I can easily find the best spots for group discussions and collaborative work.
 
 As a busy student, I want the timetable to be customizable and easily accessible, so I can efficiently plan my daily schedule and manage extracurricular activities.
@@ -164,13 +138,9 @@ As a new student, I want the study tips to be presented in an engaging and acces
 
 As a first-year student, I want the planner to be synchronized with the school year timetable, so I can easily keep track of important dates and deadlines.
 
-As a teacher, I want a user-friendly interface on the digital platform to easily upload and manage course materials, ensuring students have access to the necessary resources.
-
 As a student, I want to receive timely notifications or alerts for important academic deadlines, such as exam dates or assignment due dates, to stay organized and prepared.
 
 As a student, I expect the book material to be accurate and reliable.
-
-As a teacher, I hope first-year students quickly become familiar with the university's system (HZ).
 
 As a student, I wish for a way to transfer data from the physical book to the digital version.
 
@@ -184,7 +154,6 @@ As a student, I want the digital platform to reflect any schedule or course chan
 
 As a student, I want to use the digital platform to improve my planning skills.
 
-As a teacher, I want to be easily accessible to students seeking information about my course.
 
 
 
