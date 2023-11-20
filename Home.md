@@ -1,4 +1,4 @@
-a# HZ Planner: Your Ultimate First-Year Survival Guide
+# HZ Planner: Your Ultimate First-Year Survival Guide
 
 Embark on your academic journey with confidence! **HZ Planner** is more than just a survival guide; it's your indispensable companion to thrive in your first year at HZ University of Applied Sciences.
 
