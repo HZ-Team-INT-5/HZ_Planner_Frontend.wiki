@@ -1,0 +1,1 @@
+As a student assistant, I want to contribute to the creation of course materials (book or website) to earn ECs and ensure the study course is up-to-date.
