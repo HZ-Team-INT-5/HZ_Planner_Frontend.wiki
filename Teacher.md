@@ -1,16 +1,16 @@
-As a teacher, I want a user-friendly interface on the digital platform to easily upload and manage course materials, ensuring students have access to the necessary resources.
+1a. As a teacher, I want a user-friendly interface on the digital platform to easily upload and manage course materials, ensuring students have access to the necessary resources.
 
-As a teacher, I want the ability to update the digital platform in case exam schedules need to be changed.
+1b. As a teacher, I want the ability to update the digital platform in case exam schedules need to be changed.
 
-As a teacher, I hope first-year students quickly become familiar with the university's system (HZ).
+2. As a teacher, I hope first-year students quickly become familiar with the university's system (HZ).
 
-As a teacher, I want to be able to interact with the student through this platform.
+3. As a teacher, I want to be able to interact with the student through this platform.
 
-As a teacher, I want to be able to inform a student of changes or suggestions for in their book.
+4. As a teacher, I want to be able to inform a student of changes or suggestions for in their book.
 
-As a teacher, I want the online planner to use Learn’s API, so that the students get accurate information for meetings and/or deadlines.
+5. As a teacher, I want the online planner to use Learn’s API, so that the students get accurate information for meetings and/or deadlines.
 
-As a teacher, I want to be able to modify the book for different studies, so that different courses can also use it.
+6. As a teacher, I want to be able to modify the book for different studies, so that different courses can also use it.
 
 As a teacher, I want the content to be updated yearly, so that the exam dates match.
 
