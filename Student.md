@@ -54,7 +54,7 @@
 
 41. As a first year student, I want to be able to lookup past experiences of students or useful guiding for my first year.
 
-42. As a first year student, I want to be able to lookup past experiences of students or useful guiding for my first year.
+42. As a first year student, I want to be able to plan new appointments on the calendar, so that I don't forget about any meetings.
 
 43. As a first-year student, I want to be able to ask school related questions in a accessible way.
 
