@@ -12,9 +12,9 @@
 
 6. As a teacher, I want to be able to modify the book for different studies, so that different courses can also use it.
 
-As a teacher, I want the content to be updated yearly, so that the exam dates match.
+7. As a teacher, I want the content to be updated yearly, so that the exam dates match.
 
-As a teacher, I want to be easily accessible to students seeking information about my course.
+8. As a teacher, I want to be easily accessible to students seeking information about my course.
 
-As a concerned parent, I want the teacher information section to include details such as contact information and office hours, so I can quickly 
+9. As a concerned parent, I want the teacher information section to include details such as contact information and office hours, so I can quickly 
 communicate with the teachers when necessary.
