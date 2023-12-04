@@ -1,3 +1,17 @@
+User Story:
+- (Text)
+
+Done when:
+- (Text)
+
+Estimated time:
+- x Hours
+
+Actual time:
+- x Hours (+ time difference optional)
+
+----------------------------------------
+
 -14. Add a calendar page.
 
 -42. Add the possibility of adding new appointments on the calendar.
