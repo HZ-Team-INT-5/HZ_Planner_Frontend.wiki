@@ -2,6 +2,22 @@
 
 Embark on your academic journey with confidence! **HZ Planner** is more than just a survival guide; it's your indispensable companion to thrive in your first year at HZ University of Applied Sciences.
 
+---------------
+
+User Story:
+- (Text)
+
+Done when:
+- (Text)
+
+Estimated time:
+- x Hours
+
+Actual time:
+- x Hours (+ time difference optional)
+
+---------------
+
 ## What's Inside: Your Blueprint for Success
 
 1. **Comprehensive Planner:** Stay on top of your schedule with our meticulously designed planner, ensuring you never miss a deadline or important event. Seamlessly integrated with the school's API, the digital version syncs effortlessly with your daily routine.
