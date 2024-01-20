@@ -15,7 +15,6 @@ Embark on your academic journey with confidence! **HZ Planner** is more than jus
 
 ## Digital Version: Your Personalized Academic Assistant
 
-Experience a new level of organization with our digital version. Linked directly to the school's API, our planner becomes your personalized academic assistant:
 
 - **Real-time Notifications:** Receive timely alerts via email about upcoming events, deadlines, and essential university updates, ensuring you're always in the know.
 
