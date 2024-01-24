@@ -1,11 +1,11 @@
 ## Our choice
 
 Options and their main characteristics:
-trunk-based – requires near perfect automation, only main branch
-feature branches/github flow – no dev branch, main->feature; feature->main
-forking strategy – mostly used for opensource projects. Separate projects connect to one
-release branches – different teams : different releases
-git flow ☑ - hated by many, main is production, dev is dev, features come out of dev, releases come out from dev, everything merges everywhere.
+<br>trunk-based – requires near perfect automation, only main branch
+<br>feature branches/github flow – no dev branch, main->feature; feature->main
+<br>forking strategy – mostly used for opensource projects. Separate projects connect to one
+<br>release branches – different teams : different releases
+<br>git flow ☑ - hated by many, main is production, dev is dev, features come out of dev, releases come out from dev, everything merges everywhere.
 environment branching – too complex, everything connects to everything
 
 
