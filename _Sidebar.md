@@ -6,7 +6,7 @@
 
 * [Weekly Goals](Backlog)
 
-* [Branching model](Backlog)
+* [Branching model](Branching-model)
 * [Sprint planning](Backlog)
 * [Release planning](Backlog)
 * [Testing with end users](Backlog)
