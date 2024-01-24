@@ -1,3 +1,22 @@
+## Our choice
+
+Options and their main characteristics:
+trunk-based – requires near perfect automation, only main branch
+feature branches/github flow – no dev branch, main->feature; feature->main
+forking strategy – mostly used for opensource projects. Separate projects connect to one
+release branches – different teams : different releases
+git flow ☑ - hated by many, main is production, dev is dev, features come out of dev, releases come out from dev, everything merges everywhere.
+environment branching – too complex, everything connects to everything
+
+
+We use git flow. The team decided that having a branch for every feature would be best for continuous integration.
+However, we do not create a branch for every release. When it is time for a release,
+the 'development' branch merges with 'main'.
+
+Why we did NOT go for GitHub flow?
+-	We did not like the idea of a feature branch merging directly into production (main). We also did not want to postpone pull requests. Once a pull request is created, we wanted it handled as quickly as possible.
+
+
 ## BRANCHING MODEL 1.0
 branching model pics here
 1.0
