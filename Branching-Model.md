@@ -18,11 +18,11 @@ However, we do not create a branch for every release. When it is time for a rele
 -	We did not like the idea of a feature branch merging directly into production (main). We also did not want to postpone pull requests. Once a pull request is created, we wanted it handled as quickly as possible.
 
 
-## BRANCHING MODEL 1.0
+## Branching Model 1.0
 branching model pics here
 1.0
 
 
-## BRANCHING MODEL 2.0
+## Branching Model 2.0
 branching model pics here
 2.0
