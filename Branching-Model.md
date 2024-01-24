@@ -19,13 +19,8 @@ However, we do not create a branch for every release. When it is time for a rele
 
 
 ## Branching Model 1.0
-branching model pics here
-1.0
 ![image](https://github.com/HZ-Team-INT-5/HZ_Planner_Frontend/assets/112828503/b44a71d5-1e3c-4824-a973-e9f540268062)
 
 
 ## Branching Model 2.0
-branching model pics here
-2.0
-
 ![image](https://github.com/HZ-Team-INT-5/HZ_Planner_Frontend/assets/112828503/f4867b90-9ca7-4e7b-b880-37b4f44447ac)
