@@ -1,13 +1,20 @@
 ## Our choice
 
 Options and their main characteristics:
-<br><br>1. Trunk-based – requires near perfect automation, only main branch
-<br> 2. Feature branches/GitHub Flow – no dev branch, main->feature; feature->main
-<br> 3. Forking strategy – mostly used for opensource projects. Separate projects connect to one
-<br> 4. Release branches – different teams : different releases
-<br> 5. GitFlow ☑ - hated by many, main is production, dev is dev, features come out of dev, releases come out from dev, hotfixes come out of main, everything merges everywhere.
-<br> 6. Environment branching – too complex, everything connects to everything
+1. **Trunk-based:** Requires near perfect automation, only main branch
 
+2. **Feature branches/GitHub Flow:** No dev branch, main -> feature; feature -> main
+
+3. **Forking strategy:** Mostly used for open-source projects. Separate projects connect to one
+
+4. **Release branches:** Different teams : different releases
+
+5. **GitFlow ☑:** Hated by many, main is production, dev is dev, features come out of dev, releases come out from dev, hotfixes come out of main, everything merges everywhere.
+
+6. **Environment branching:** Too complex, everything connects to everything
+
+
+<br>
 
 We use git flow. The team decided that having a branch for every feature would be best for continuous integration.
 However, we do not create a branch for every release. When it is time for a release,
