@@ -12,7 +12,7 @@ Workflow options and their main characteristics:
 <br>
 
 We use _**GitFlow**_. The team decided that having a branch for every feature would be best for continuous integration.
-However, we do not create a branch for every release. When it is time for a release, the 'development' branch merges with 'main'.
+However, we do not create a branch for every release. When it is time for a release, the _'development'_ branch merges with _'main'_.
 
 **_Why we did NOT go for GitHub flow?_**
 -	We did not like the idea of a feature branch merging directly into production (main). We also did not want to postpone pull requests. Once a pull request is created, we wanted it handled as quickly as possible.
