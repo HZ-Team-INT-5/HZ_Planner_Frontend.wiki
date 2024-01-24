@@ -15,7 +15,7 @@ We use git flow. The team decided that having a branch for every feature would b
 However, we do not create a branch for every release. When it is time for a release,
 the 'development' branch merges with 'main'.
 
-Why we did NOT go for GitHub flow?
+_Why we did NOT go for GitHub flow?_
 -	We did not like the idea of a feature branch merging directly into production (main). We also did not want to postpone pull requests. Once a pull request is created, we wanted it handled as quickly as possible.
 
 
