@@ -5,3 +5,9 @@
   * [Student user stories (14-91) ](Student)
 
 * [Weekly Goals](Backlog)
+
+* [Branching model](Backlog)
+* [Sprint planning](Backlog)
+* [Release planning](Backlog)
+* [Testing with end users](Backlog)
+
