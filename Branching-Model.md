@@ -23,4 +23,4 @@ However, we do not create a branch for every release. When it is time for a rele
 
 
 ## Branching Model 2.0
-![image](https://github.com/HZ-Team-INT-5/HZ_Planner_Frontend/assets/112828503/f4867b90-9ca7-4e7b-b880-37b4f44447ac)
+![image](https://github.com/HZ-Team-INT-5/HZ_Planner_Frontend/assets/112828503/9c72ea93-9a9a-4847-972c-5157535e8bd5)
