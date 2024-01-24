@@ -1,6 +1,6 @@
 ## Our choice
 
-Options and their main characteristics:
+Workflow options and their main characteristics:
 1. **Trunk-based:** Requires near perfect automation, only main branch
 2. **Feature branches/GitHub Flow:** No dev branch, main -> feature; feature -> main
 3. **Forking strategy:** Mostly used for open-source projects. Separate projects connect to one
