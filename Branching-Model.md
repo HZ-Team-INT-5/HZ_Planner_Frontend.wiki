@@ -5,7 +5,7 @@ Options and their main characteristics:
 <br>Feature branches/GitHub Flow – no dev branch, main->feature; feature->main
 <br>Forking strategy – mostly used for opensource projects. Separate projects connect to one
 <br>Release branches – different teams : different releases
-<br>GitFlow ☑ - hated by many, main is production, dev is dev, features come out of dev, releases come out from dev, everything merges everywhere.
+<br>GitFlow ☑ - hated by many, main is production, dev is dev, features come out of dev, releases come out from dev, hotfixes come out of main, everything merges everywhere.
 environment branching – too complex, everything connects to everything
 
 
