@@ -7,8 +7,8 @@
 * [Weekly Goals](Backlog)
 
 * [Other...]
-_  * [Branching model](Branching-model)_
-  _* [Sprint planning](Sprint-planning)_
-  _* [Release planning](Release-planning)_
-  _* [Testing with end users](Testing-with-end-users)_
+  * [Branching model](Branching-model)
+  * [Sprint planning](Sprint-planning)
+  * [Release planning](Release-planning)
+  * [Testing with end users](Testing-with-end-users)
 
