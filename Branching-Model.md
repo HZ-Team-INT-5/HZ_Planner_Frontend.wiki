@@ -2,7 +2,7 @@
 
 Workflow options and their main characteristics:
 1. **Trunk-based:** Requires near perfect automation, only main branch, usually best for single-developer projects.
-2. **Feature branches/GitHub Flow:** No dev branch, main -> feature; feature -> main.
+2. **Feature branches/GitHub Flow:** No dev branch, feature branches derive directly from main. main -> feature; feature -> main.
 3. **Forking strategy:** Mostly used for open-source projects. Separate projects connect to one.
 4. **Release branches:** Different teams - different releases. Lots of waiting on others to finish what they're developing.
 5. **GitFlow:** Hated by many, main is production, dev is dev, features come out of dev, releases come out from dev, hotfixes come out of main, everything merges everywhere. ☑
