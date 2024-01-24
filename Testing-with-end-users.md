@@ -1,3 +1,3 @@
-## TESTING WITH END USERS
+## Testing with end users
 
 testing stuff goes here
