@@ -6,7 +6,7 @@ Options and their main characteristics:
 <br>* Forking strategy – mostly used for opensource projects. Separate projects connect to one
 <br>* Release branches – different teams : different releases
 <br>* GitFlow ☑ - hated by many, main is production, dev is dev, features come out of dev, releases come out from dev, hotfixes come out of main, everything merges everywhere.
-environment branching – too complex, everything connects to everything
+<br>* Environment branching – too complex, everything connects to everything
 
 
 We use git flow. The team decided that having a branch for every feature would be best for continuous integration.
