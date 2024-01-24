@@ -9,5 +9,5 @@
 * [Branching model](Branching-model)
 * [Sprint planning](Sprint-planning)
 * [Release planning](Release-planning)
-* [Testing with end users](Backlog)
+* [Testing with end users](Testing-with-end-users)
 
