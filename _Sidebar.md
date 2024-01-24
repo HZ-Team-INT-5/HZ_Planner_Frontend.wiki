@@ -9,4 +9,5 @@
   * [Sprint planning](Sprint-planning)
   * [Release planning](Release-planning)
   * [Testing with end users](Testing-with-end-users)
+  * Team coding standards
 
