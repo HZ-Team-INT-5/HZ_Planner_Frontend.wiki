@@ -1,0 +1,1 @@
+![image](https://github.com/HZ-Team-INT-5/HZ_Planner_Frontend/assets/60880312/defcf8a0-9e42-4cf8-bce4-1b65a04eeed7)
